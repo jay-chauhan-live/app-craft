@@ -31,3 +31,9 @@ cp -r skills/app-craft ~/.claude/skills/
 ## Licence
 
 MIT
+
+## Links
+
+- [Project page](https://www.jaychauhan.live/projects/app-craft)
+- [Article: how to make an app feel native](https://www.jaychauhan.live/writing/jay-chauhan-app-craft-make-any-app-feel-native)
+- Made by [Jay Chauhan](https://www.jaychauhan.live)
